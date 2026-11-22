@@ -4,7 +4,7 @@ target/
 !**/src/test/**/target/
 .kotlin
 .allure
-allure-results
+target/allure-results
 
 ### IntelliJ IDEA ###
 .idea/modules.xml

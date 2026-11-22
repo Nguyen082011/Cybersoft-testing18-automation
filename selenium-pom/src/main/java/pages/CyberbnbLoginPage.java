@@ -1,5 +1,6 @@
 package pages;
 
+import io.qameta.allure.Allure;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -19,9 +20,11 @@ public class CyberbnbLoginPage extends BasePage{
     }
 
     public void open(){
-        driver.get("https://demo5.cybersoft.edu.vn/");
+        Allure.step("Truy cập trang web", ()->{
+            driver.get("https://demo5.cybersoft.edu.vn/");
 //        vì truy cập page cần test cần có thời gian nên cần delay
-        wait.until(ExpectedConditions.visibilityOfElementLocated(UserIcon));
+            wait.until(ExpectedConditions.visibilityOfElementLocated(UserIcon));
+        });
     }
     public void login(String email, String password){
         WebElement userIcon= driver.findElement(UserIcon);

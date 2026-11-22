@@ -3,7 +3,7 @@
 <suite name="Cybersoft automation parallel" parallel="tests" thread-count="3">
     <test name="Login test">
         <classes>
-            <class name="tests.CYberbnbLoginTest"/>
+            <class name="tests.CyberbnbLoginTest"/>
         </classes>
     </test>
 

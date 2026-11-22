@@ -4,7 +4,7 @@ import org.testng.Assert;
 import org.testng.annotations.Test;
 import pages.CyberbnbLoginPage;
 
-public class CYberbnbLoginTest extends ParallelBaseTest{
+public class CyberbnbLoginTest extends ParallelBaseTest{
     @Test
     public void loginTest() throws InterruptedException {
         CyberbnbLoginPage loginPage=new CyberbnbLoginPage(getDriver(),getWait());
