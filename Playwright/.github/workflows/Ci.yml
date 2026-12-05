@@ -1,0 +1,48 @@
+# mục đích của CI: mỗi khi có code mới được repo, CI sẽ tự động chạy(build + test script) để kiểm tra code mới có lỗi hay không. Nếu code lỗi, CI sẽ gửi thông báo cho tester để fix trước khi merge code vào branch.
+# ->xuất báo cáo allure report, gửi kết quả qua email/slack/team.
+# tên workflow
+name: Playwright Testing
+# khai báo các sự kiện kích hoạt workflow, ví dụ:push, pull request,...
+on:
+  # tự động chạy khi có code mới push lên repo
+  push:
+    branches: [main]
+  # tự động chạy khi có pull_request từ branch khác vào main branch
+  pull_request:
+    branches: [main]
+  workflow_dispatch: #cho phép chạy workflow thủ công từ giao diện Github Actions
+# khai báo danh sách các công việc thực hiện trong workflow
+jobs:
+  # khai báo tên công việc
+  testing: #khai báo biến môi trường chạy test, máy ảo linux do github cung cấp
+  run-on: ubuntu-latest
+  # khai báo bước thực hiện
+  steps:
+    # b1: clone source code từ repo về máy ảo
+    name: Checkout repository
+    uses: actions/checkout@v4
+    # b2: cái Node.js
+    name: Set up Node.js
+    uses: actions/setup-node@v4
+    # cấu hình Node.js trong workflow
+    with:
+      node-version: 24
+    # b3: cài package cần thiết
+    name: Install dependencies
+    run: npm install
+    # b4: cài trình duyệt của playwright
+    name: Install Playwright Browsers
+    run: npx playwright install
+    # b5: chạy test script
+    name: Run Playwright Tests
+    run: npm run test
+    # b6: xuất báo cáo
+    name: Generate Allure Report
+    run: npm run allure:generate
+    # b7: lưu báo cáo dưới dạng artifact để tải về sau khi chạy workflow
+    name: Upload Allure Report
+    uses: actions/Upload-artifact@v4
+    with:
+      name: allure-report
+      path: allure-report/
+      retention-days: 5 #lưu trữ trong 5 ngày, rồi tự động xóa

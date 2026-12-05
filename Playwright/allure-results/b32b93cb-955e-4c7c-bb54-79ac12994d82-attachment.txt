@@ -1,0 +1,36 @@
+[ 'href' ]
+Promise { <pending> }
+City name: Hồ Chí Minh15 phút lái xe, href:/rooms/ho-chi-minh
+[ 'href' ]
+Promise { <pending> }
+City name: Cần Thơ3 giờ lái xe, href:/rooms/can-tho
+[ 'href' ]
+Promise { <pending> }
+City name: Nha Trang6.5 giờ lái xe, href:/rooms/nha-trang
+[ 'href' ]
+Promise { <pending> }
+City name: Hà Nội15 phút lái xe, href:/rooms/ha-noi
+[ 'href' ]
+Promise { <pending> }
+City name: Phú Quốc7.5 giờ lái xe, href:/rooms/phu-quoc
+[ 'href' ]
+Promise { <pending> }
+City name: Đà Nẵng45 phút lái xe, href:/rooms/da-nang
+[ 'href' ]
+Promise { <pending> }
+City name: Đà Lạt30 phút lái xe, href:/rooms/da-lat
+[ 'href' ]
+Promise { <pending> }
+City name: Phan Thiết5 giờ lái xe, href:/rooms/phan-thiet
+[ 'data-aos', 'href', 'class' ]
+Promise { <pending> }
+City name: Toàn bộ nhà, href:/rooms/ho-chi-minh
+[ 'data-aos', 'href', 'class' ]
+Promise { <pending> }
+City name: Chỗ ở độc đáo, href:/rooms/nha-trang
+[ 'data-aos', 'href', 'class' ]
+Promise { <pending> }
+City name: Trang trại và thiên nhiên, href:/rooms/da-lat
+[ 'data-aos', 'href', 'class' ]
+Promise { <pending> }
+City name: Cho phép mang theo thú cưng, href:/rooms/da-nang
