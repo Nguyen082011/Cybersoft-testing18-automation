@@ -4,7 +4,15 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "demo": "npx playwright test example --project=chromium --headed"
+    "demo": "npx playwright test example --project=chromium --headed",
+    "home:chromium": "npx playwright test home --headed --project=chromium",
+    "home:page": "npx playwright test home --headed --project=chromium -g 'Kiểm tra xuất hiện các menu trên page Home'",
+    "login:chromium": "npx playwright test login --headed --project=chromium",
+    "resister:chromium": "npx playwright test resister --headed --project=chromium",
+    "test": "npx playwright test --project=chromium",
+    "allure:report": "allure generate allure-results --clean && allure open allure-report",
+    "allure:generate": "allure generate allure-results --clean",
+    "allure:open": "allure open allure-report"
   },
   "keywords": [],
   "author": "",
@@ -12,6 +20,11 @@
   "type": "module",
   "devDependencies": {
     "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.6"
+    "@types/node": "^26.6.6",
+    "allure": "^3.33.0",
+    "allure-playwright": "^3.16.0"
+  },
+  "dependencies": {
+    "allure-js-commons": "^3.16.0"
   }
 }

@@ -1,0 +1,12 @@
+[ 'data-aos', 'href', 'class' ]
+Promise { <pending> }
+City name: Toàn bộ nhà, href:/rooms/ho-chi-minh
+[ 'data-aos', 'href', 'class' ]
+Promise { <pending> }
+City name: Chỗ ở độc đáo, href:/rooms/nha-trang
+[ 'data-aos', 'href', 'class' ]
+Promise { <pending> }
+City name: Trang trại và thiên nhiên, href:/rooms/da-lat
+[ 'data-aos', 'href', 'class' ]
+Promise { <pending> }
+City name: Cho phép mang theo thú cưng, href:/rooms/da-nang
